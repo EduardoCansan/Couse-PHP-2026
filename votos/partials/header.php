@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><? echo $title ?? 'Meu site'; ?></title>
+    <title><?php echo htmlspecialchars($title ?? 'Meu site'); ?></title>
 
     <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
@@ -17,8 +17,8 @@
     </nav>
     <header class="bg-white">
         <div class="container py-5">
-            <h1 class="display-6 mb-1"><? echo $hero ?></h1>
-            <p class="text-muted mb-0"><? echo $heroLead ?></p>
+            <h1 class="display-6 mb-1"><?php echo htmlspecialchars($hero ?? ''); ?></h1>
+            <p class="text-muted mb-0"><?php echo htmlspecialchars($heroLead ?? ''); ?></p>
         </div>
     </header>
     <main class="container py-5 flex-grow-1">
