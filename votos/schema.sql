@@ -1,3 +1,8 @@
+-- Cria o banco de dados
+CREATE DATABASE poll;
+-- Acessa o banco de dados
+USE poll;
+
 -- Tabela `polls`: guarda as ENQUETES.
 --  - id: identificador da enquete
 --  - question: texto da pergunta
