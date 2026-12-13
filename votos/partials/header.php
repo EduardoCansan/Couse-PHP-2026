@@ -17,8 +17,8 @@
     </nav>
     <header class="bg-white">
         <div class="container py-5">
-            <h1 class="display-6 mb-1">Bem-vindo</h1>
-            <p class="text-muted mb-0">Subtitulo</p>
+            <h1 class="display-6 mb-1"><? echo $hero ?></h1>
+            <p class="text-muted mb-0"><? echo $heroLead ?></p>
         </div>
     </header>
     <main class="container py-5 flex-grow-1">
