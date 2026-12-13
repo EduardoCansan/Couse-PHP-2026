@@ -21,7 +21,27 @@ function get_current_poll() {
 
     $row = $db->query("SELECT current_poll_id FROM settings WHERE id = 1")->fetch();
 
-    if(!$row || !$row['current_poll_id']) {
-        return null;
+    if(!$row || !$row['current_poll_id']) {return null;}
+
+    $pid = (int) $row['current_poll_id'];
+    
+    $sttmt = $db->prepare("SELECT * FROM polls WHERE id = ?");
+    $sttmt->execute([$pid]);
+    
+    $poll = $sttmt->fetch();
+    
+    $sttmt = $db->prepare("SELECT * FROM poll_options WHERE poll_id = ?");
+    $sttmt->execute([$pid]);
+    $options = $sttmt->fetchAll();
+
+    $total = 0;
+    foreach($options as $option) {
+        $total += (int) $option['votes'];
     }
+
+    return [
+        'poll' => $poll,
+        'options' => $options,
+        'total_votes' => $total
+    ];
 }
