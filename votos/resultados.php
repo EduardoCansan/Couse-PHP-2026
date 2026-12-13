@@ -7,7 +7,7 @@ $data = get_current_poll();
 
 render('results', [
     'title' => 'Resultados da Enquete',
-    'hero' => 'Resultados',
-    'heroLead' => 'Veja os percetuais da enquete ativa.',
+    'hero' => 'Resultados da Enquete',
+    'heroLead' => 'Veja os percentuais da enquete ativa.',
     'data' => $data
 ]);
