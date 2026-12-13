@@ -1,5 +1,5 @@
 -- Cria o banco de dados
-CREATE DATABASE poll;
+CREATE DATABASE IF NOT EXISTS poll;
 -- Acessa o banco de dados
 USE poll;
 
