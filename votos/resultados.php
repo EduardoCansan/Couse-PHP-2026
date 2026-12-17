@@ -9,5 +9,6 @@ render('results', [
     'title' => 'Resultados da Enquete',
     'hero' => 'Resultados da Enquete',
     'heroLead' => 'Veja os percentuais da enquete ativa.',
-    'data' => $data
+    'data' => $data,
+    'withWidth' => false
 ]);
