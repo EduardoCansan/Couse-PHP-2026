@@ -10,5 +10,5 @@ render('home', [
     'hero' => 'Bem-vindo',
     'heroLead' => 'Site de Notícias: leia o que quiser',
     'data' => $data,
-    'withWidth' => true
+    'withWidget' => true
 ]);

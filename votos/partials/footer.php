@@ -6,7 +6,7 @@
     </div>
 
     <!-- ENQUETE -->
-    <?php if($withWidget): ?>
+    <?php if ($withWidget ?? false): ?>
         <?php require __DIR__ . '/poll_widget.php'; ?>
     <?php endif; ?>
 </body>
