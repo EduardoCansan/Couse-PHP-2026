@@ -45,3 +45,12 @@ function get_current_poll() {
         'total_votes' => $total
     ];
 }
+
+function has_voted($pollId) {
+    return isset($_COOKIE['voted_poll_' . $pollId]);
+}
+
+function set_voted_cookie($pollId) {
+    $days = define('VOTE_COOKIE_DAYS');
+    setcookie('voted_poll_' . $pollId, '1', time() + (86400 * $days), "/");
+}
